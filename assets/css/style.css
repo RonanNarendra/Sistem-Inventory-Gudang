@@ -1,0 +1,159 @@
+/* === GENERAL === */
+body {
+    background-color: #f8f9fc;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+
+/* === MAIN CONTENT === */
+.main-content {
+    margin-left: 260px;
+    padding: 35px 35px;
+    transition: 0.3s;
+    min-height: 100vh;
+    background: #f3f5fa;
+}
+
+/* === DASHBOARD CARDS === */
+.card {
+    border: none;
+    border-radius: 12px;
+    color: #fff;
+    padding: 20px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Gradients untuk tiap card */
+.gradient-pink {
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+}
+
+.gradient-green {
+    background: linear-gradient(45deg, #56ab2f, #a8e063);
+}
+
+.gradient-orange {
+    background: linear-gradient(45deg, #f7971e, #ffd200);
+}
+
+.gradient-blue {
+    background: linear-gradient(45deg, #2193b0, #6dd5ed);
+}
+
+.gradient-purple {
+    background: linear-gradient(45deg, #654ea3, #eaafc8);
+}
+
+.card h6 {
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.9;
+}
+
+.card h3 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+/* === TABLES === */
+.table thead {
+    background-color: #4e73df;
+    color: #fff;
+}
+
+.table th,
+.table td {
+    text-align: center !important;
+    vertical-align: middle !important;
+}
+
+.table tbody tr:hover td {
+    background-color: #f2f2f2 !important;
+    transform: none !important;
+}
+
+/* === BUTTONS === */
+.btn-primary {
+    background-color: #4e73df;
+    border: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #2e59d9;
+}
+
+/* === FORM === */
+input,
+select,
+textarea {
+    border-radius: 8px !important;
+}
+
+.container-box {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 28px;
+    background: white;
+    border-radius: 14px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.12);
+    transition: 0.25s ease;
+}
+
+.container-box:hover {
+    box-shadow: 0 10px 22px rgba(0, 0, 0, 0.17);
+}
+
+
+/* ===== LIST STYLE ===== */
+.container-box ul {
+    margin-top: 12px;
+    padding-left: 22px;
+}
+
+.container-box ul li {
+    margin: 6px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+/* ===== HR / PEMBATAS ===== */
+.container-box hr {
+    margin: 25px 0;
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+/* ===== RESPONSIVE RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .main-content {
+        margin-left: 80px;
+        padding: 25px 20px;
+    }
+
+    .sidebar.collapsed + .main-content {
+        margin-left: 0;
+    }
+
+    .container-box {
+        margin: 20px 10px;
+        padding: 22px;
+    }
+}
+
+/* === FOOTER === */
+.footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+    color: #888;
+}
